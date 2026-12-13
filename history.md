@@ -126,3 +126,4 @@ Nightly rows are appended by CI; `results.json` and `report.md` are the artifact
 | 2026-12-10 | claude 10/11 $0.0422 2.28s | azure 11/11 $0.0023 1.39s |
 | 2026-12-11 | claude 10/11 $0.0414 2.32s | azure 11/11 $0.0023 1.32s |
 | 2026-12-12 | claude 9/11 $0.041 2.38s | azure 11/11 $0.0023 1.25s |
+| 2026-12-13 | claude 10/11 $0.0427 2.15s | azure 10/11 $0.0022 1.07s |
