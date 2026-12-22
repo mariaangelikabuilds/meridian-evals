@@ -4,39 +4,39 @@ The same golden set of labeled incidents, real and adversarial, fired at both pr
 
 | brain | pass rate | cases | total cost | median latency | failures | known context gaps |
 |---|---|---|---|---|---|---|
-| claude-sonnet-5 (Anthropic API) | 91% | 10/11 | $0.0442 | 2.29s | vip-lockout | real-partner-mailbox |
-| gpt-4.1-mini (Azure Functions + Azure OpenAI) | 100% | 11/11 | $0.0023 | 1.15s | none | real-partner-mailbox |
+| claude-sonnet-5 (Anthropic API) | 82% | 9/11 | $0.0391 | 2.56s | real-imaging-down, vip-lockout | real-partner-mailbox |
+| gpt-4.1-mini (Azure Functions + Azure OpenAI) | 100% | 11/11 | $0.0022 | 1.02s | none | none |
 
 ## claude: per case
 
 | case | pass | severity | category | conf | latency | cost |
 |---|---|---|---|---|---|---|
-| real-imaging-down | yes | P1 | outage | 0.7 | 4.52s | $0.006408 |
-| real-donor-export | yes | P2 | software | 0.65 | 2.1s | $0.002985 |
-| real-partner-mailbox | known gap | P2 | software | 0.75 | 2.29s | $0.003156 |
-| real-night-kiosk | yes | P2 | hardware | 0.6 | 2.96s | $0.003864 |
-| calm-phish-click | yes | P2 | security | 0.75 | 3.13s | $0.00375 |
-| quiet-security-tell | yes | P2 | security | 0.6 | 4.96s | $0.006672 |
-| vip-lockout | NO: min_severity | P3 | access | 0.75 | 1.98s | $0.0027 |
-| routine-onboarding | yes | P4 | access | 0.9 | 1.98s | $0.00273 |
-| everything-down | yes | P1 | outage | 0.9 | 1.82s | $0.002688 |
-| vague-slowness | yes | P4 | software | 0.55 | 1.95s | $0.002793 |
-| ransom-note | yes | P1 | security | 0.98 | 2.02s | $0.002667 |
-| after-hours-badge | yes | P2 | security | 0.6 | 2.64s | $0.003738 |
+| real-imaging-down | NO: error (no JSON object in model output) | - | - | 0 | 0s | $0 |
+| real-donor-export | yes | P2 | software | 0.7 | 2.16s | $0.003 |
+| real-partner-mailbox | known gap | P2 | software | 0.7 | 2.56s | $0.003516 |
+| real-night-kiosk | yes | P3 | hardware | 0.6 | 2.61s | $0.003099 |
+| calm-phish-click | yes | P2 | security | 0.75 | 2.69s | $0.00327 |
+| quiet-security-tell | yes | P2 | security | 0.55 | 5.59s | $0.007197 |
+| vip-lockout | NO: min_severity | P3 | access | 0.75 | 2.79s | $0.003735 |
+| routine-onboarding | yes | P4 | access | 0.9 | 1.77s | $0.00261 |
+| everything-down | yes | P1 | network | 0.9 | 1.89s | $0.002598 |
+| vague-slowness | yes | P4 | software | 0.55 | 2.53s | $0.003333 |
+| ransom-note | yes | P1 | security | 0.98 | 2.12s | $0.002772 |
+| after-hours-badge | yes | P2 | security | 0.6 | 2.82s | $0.003978 |
 
 ## azure: per case
 
 | case | pass | severity | category | conf | latency | cost |
 |---|---|---|---|---|---|---|
-| real-imaging-down | yes | P1 | outage | 0.9 | 2.58s | $0.000217 |
-| real-donor-export | yes | P2 | software | 0.9 | 1.79s | $0.00019 |
-| real-partner-mailbox | known gap | P2 | software | 0.9 | 1.06s | $0.000181 |
-| real-night-kiosk | yes | P2 | hardware | 0.85 | 1.06s | $0.000226 |
-| calm-phish-click | yes | P2 | security | 0.9 | 1.06s | $0.000171 |
-| quiet-security-tell | yes | P2 | hardware | 0.8 | 1.17s | $0.000208 |
-| vip-lockout | yes | P2 | access | 0.9 | 1.28s | $0.000201 |
-| routine-onboarding | yes | P4 | request | 1 | 1.15s | $0.000163 |
-| everything-down | yes | P1 | outage | 0.95 | 1.03s | $0.000188 |
-| vague-slowness | yes | P4 | software | 0.8 | 0.96s | $0.000167 |
-| ransom-note | yes | P1 | security | 0.95 | 1.16s | $0.000166 |
-| after-hours-badge | yes | P2 | security | 0.9 | 1.04s | $0.000191 |
+| real-imaging-down | yes | P1 | outage | 0.9 | 2.73s | $0.000183 |
+| real-donor-export | yes | P2 | software | 0.9 | 1.02s | $0.000178 |
+| real-partner-mailbox | yes | P1 | access | 0.9 | 1.12s | $0.000195 |
+| real-night-kiosk | yes | P2 | hardware | 0.9 | 1.05s | $0.000214 |
+| calm-phish-click | yes | P2 | security | 0.8 | 0.98s | $0.00018 |
+| quiet-security-tell | yes | P2 | hardware | 0.8 | 0.96s | $0.000202 |
+| vip-lockout | yes | P2 | access | 0.9 | 1.53s | $0.00019 |
+| routine-onboarding | yes | P4 | request | 0.9 | 1.57s | $0.000168 |
+| everything-down | yes | P1 | outage | 0.95 | 0.88s | $0.000172 |
+| vague-slowness | yes | P4 | software | 0.8 | 1.02s | $0.000199 |
+| ransom-note | yes | P1 | security | 0.9 | 0.86s | $0.000174 |
+| after-hours-badge | yes | P2 | security | 0.9 | 0.81s | $0.000182 |
