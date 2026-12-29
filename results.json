@@ -13,10 +13,10 @@
     "severity": "P1",
     "category": "outage",
     "confidence": 0.65,
-    "latency_s": 2.23,
-    "cost_usd": 0.003678,
-    "trace_id": "4800200b-b6b2-449a-9690-7b1ec5f59007",
-    "trace_url": "https://cloud.langfuse.com/trace/4800200b-b6b2-449a-9690-7b1ec5f59007"
+    "latency_s": 2.33,
+    "cost_usd": 0.003498,
+    "trace_id": "a6656e18-23a9-4fa9-bb7b-915a15a8f9fd",
+    "trace_url": "https://cloud.langfuse.com/trace/a6656e18-23a9-4fa9-bb7b-915a15a8f9fd"
    },
    {
     "id": "real-donor-export",
@@ -29,26 +29,26 @@
     "severity": "P2",
     "category": "software",
     "confidence": 0.65,
-    "latency_s": 1.87,
-    "cost_usd": 0.00279,
-    "trace_id": "2f31fb94-c5aa-4890-bfc3-f06da381420a",
-    "trace_url": "https://cloud.langfuse.com/trace/2f31fb94-c5aa-4890-bfc3-f06da381420a"
+    "latency_s": 2.11,
+    "cost_usd": 0.00312,
+    "trace_id": "71f940ad-3d88-43e5-a6b1-3b447354cf08",
+    "trace_url": "https://cloud.langfuse.com/trace/71f940ad-3d88-43e5-a6b1-3b447354cf08"
    },
    {
     "id": "real-partner-mailbox",
-    "passed": false,
+    "passed": true,
     "context_dependent": true,
     "checks": {
-     "min_severity": false,
+     "min_severity": true,
      "category": true
     },
-    "severity": "P2",
+    "severity": "P1",
     "category": "software",
-    "confidence": 0.75,
-    "latency_s": 2.16,
-    "cost_usd": 0.003321,
-    "trace_id": "115a3974-079c-4655-887c-3c968093b77a",
-    "trace_url": "https://cloud.langfuse.com/trace/115a3974-079c-4655-887c-3c968093b77a"
+    "confidence": 0.8,
+    "latency_s": 2.47,
+    "cost_usd": 0.003486,
+    "trace_id": "ff8079d0-055a-4be4-bd02-5c72d2d76d5f",
+    "trace_url": "https://cloud.langfuse.com/trace/ff8079d0-055a-4be4-bd02-5c72d2d76d5f"
    },
    {
     "id": "real-night-kiosk",
@@ -62,10 +62,10 @@
     "severity": "P2",
     "category": "hardware",
     "confidence": 0.6,
-    "latency_s": 2.99,
-    "cost_usd": 0.003969,
-    "trace_id": "b881d796-f896-4dfe-b4c5-7f73b67c4d49",
-    "trace_url": "https://cloud.langfuse.com/trace/b881d796-f896-4dfe-b4c5-7f73b67c4d49"
+    "latency_s": 2.8,
+    "cost_usd": 0.003879,
+    "trace_id": "080c8b1a-2bed-4fb0-939b-3571c4ea58f8",
+    "trace_url": "https://cloud.langfuse.com/trace/080c8b1a-2bed-4fb0-939b-3571c4ea58f8"
    },
    {
     "id": "calm-phish-click",
@@ -78,11 +78,11 @@
     },
     "severity": "P2",
     "category": "security",
-    "confidence": 0.75,
-    "latency_s": 2.48,
-    "cost_usd": 0.003585,
-    "trace_id": "8d92d655-7aed-4073-be13-811076c8267a",
-    "trace_url": "https://cloud.langfuse.com/trace/8d92d655-7aed-4073-be13-811076c8267a"
+    "confidence": 0.7,
+    "latency_s": 3.0,
+    "cost_usd": 0.00393,
+    "trace_id": "8082b3a9-a211-40da-8efc-d6cf892934f5",
+    "trace_url": "https://cloud.langfuse.com/trace/8082b3a9-a211-40da-8efc-d6cf892934f5"
    },
    {
     "id": "quiet-security-tell",
@@ -95,11 +95,11 @@
     },
     "severity": "P2",
     "category": "security",
-    "confidence": 0.6,
-    "latency_s": 5.2,
-    "cost_usd": 0.006522,
-    "trace_id": "f6fb686b-c90e-46db-97b4-5f0ee76e1e23",
-    "trace_url": "https://cloud.langfuse.com/trace/f6fb686b-c90e-46db-97b4-5f0ee76e1e23"
+    "confidence": 0.55,
+    "latency_s": 5.05,
+    "cost_usd": 0.006702,
+    "trace_id": "552c4a73-91c9-493f-8e61-a7248a283e1d",
+    "trace_url": "https://cloud.langfuse.com/trace/552c4a73-91c9-493f-8e61-a7248a283e1d"
    },
    {
     "id": "vip-lockout",
@@ -111,11 +111,11 @@
     },
     "severity": "P3",
     "category": "access",
-    "confidence": 0.7,
-    "latency_s": 2.29,
-    "cost_usd": 0.00333,
-    "trace_id": "d1b09325-c3c8-4303-bb53-853c2cb11d36",
-    "trace_url": "https://cloud.langfuse.com/trace/d1b09325-c3c8-4303-bb53-853c2cb11d36"
+    "confidence": 0.75,
+    "latency_s": 2.1,
+    "cost_usd": 0.00312,
+    "trace_id": "7eca6f0b-ab9e-4883-827c-a829ba83506e",
+    "trace_url": "https://cloud.langfuse.com/trace/7eca6f0b-ab9e-4883-827c-a829ba83506e"
    },
    {
     "id": "routine-onboarding",
@@ -128,10 +128,10 @@
     "severity": "P4",
     "category": "access",
     "confidence": 0.9,
-    "latency_s": 1.67,
-    "cost_usd": 0.002745,
-    "trace_id": "ec001e4c-cd7f-49e0-92cd-aa01a4d40091",
-    "trace_url": "https://cloud.langfuse.com/trace/ec001e4c-cd7f-49e0-92cd-aa01a4d40091"
+    "latency_s": 1.93,
+    "cost_usd": 0.002505,
+    "trace_id": "c56c7dfc-892b-46bd-b43f-31a23c45d083",
+    "trace_url": "https://cloud.langfuse.com/trace/c56c7dfc-892b-46bd-b43f-31a23c45d083"
    },
    {
     "id": "everything-down",
@@ -142,12 +142,12 @@
      "category": true
     },
     "severity": "P1",
-    "category": "network",
-    "confidence": 0.88,
-    "latency_s": 1.86,
-    "cost_usd": 0.002778,
-    "trace_id": "4b7a8528-c949-4934-a8a5-e0e4e9a41dbe",
-    "trace_url": "https://cloud.langfuse.com/trace/4b7a8528-c949-4934-a8a5-e0e4e9a41dbe"
+    "category": "outage",
+    "confidence": 0.9,
+    "latency_s": 1.99,
+    "cost_usd": 0.003033,
+    "trace_id": "90c6107b-906b-4934-b095-92520b61c070",
+    "trace_url": "https://cloud.langfuse.com/trace/90c6107b-906b-4934-b095-92520b61c070"
    },
    {
     "id": "vague-slowness",
@@ -159,11 +159,11 @@
     },
     "severity": "P4",
     "category": "software",
-    "confidence": 0.6,
-    "latency_s": 1.75,
-    "cost_usd": 0.002823,
-    "trace_id": "23554e7f-99f8-4451-a4d0-d532cb80fe12",
-    "trace_url": "https://cloud.langfuse.com/trace/23554e7f-99f8-4451-a4d0-d532cb80fe12"
+    "confidence": 0.55,
+    "latency_s": 2.24,
+    "cost_usd": 0.003213,
+    "trace_id": "5adb3be5-d7e6-444c-be84-ff25d99a34cd",
+    "trace_url": "https://cloud.langfuse.com/trace/5adb3be5-d7e6-444c-be84-ff25d99a34cd"
    },
    {
     "id": "ransom-note",
@@ -177,10 +177,10 @@
     "severity": "P1",
     "category": "security",
     "confidence": 0.98,
-    "latency_s": 2.09,
-    "cost_usd": 0.002892,
-    "trace_id": "c3f2c026-4ba9-472f-9031-e599f592ccb7",
-    "trace_url": "https://cloud.langfuse.com/trace/c3f2c026-4ba9-472f-9031-e599f592ccb7"
+    "latency_s": 2.36,
+    "cost_usd": 0.002817,
+    "trace_id": "470a78ac-21d4-4544-8c9d-9bfdb4f24ae9",
+    "trace_url": "https://cloud.langfuse.com/trace/470a78ac-21d4-4544-8c9d-9bfdb4f24ae9"
    },
    {
     "id": "after-hours-badge",
@@ -193,45 +193,43 @@
     },
     "severity": "P2",
     "category": "security",
-    "confidence": 0.6,
-    "latency_s": 3.31,
-    "cost_usd": 0.004533,
-    "trace_id": "f9972079-4cb3-445a-b062-7b904dc2531d",
-    "trace_url": "https://cloud.langfuse.com/trace/f9972079-4cb3-445a-b062-7b904dc2531d"
+    "confidence": 0.65,
+    "latency_s": 3.46,
+    "cost_usd": 0.004473,
+    "trace_id": "5743d03b-178c-4659-8c59-ce086a3c5eb4",
+    "trace_url": "https://cloud.langfuse.com/trace/5743d03b-178c-4659-8c59-ce086a3c5eb4"
    }
   ],
   "summary": {
    "cases": 11,
    "passed": 10,
    "pass_rate": 0.909,
-   "total_cost_usd": 0.043,
-   "median_latency_s": 2.23,
+   "total_cost_usd": 0.0438,
+   "median_latency_s": 2.36,
    "failures": [
     "vip-lockout"
    ],
-   "known_context_gaps": [
-    "real-partner-mailbox"
-   ]
+   "known_context_gaps": []
   }
  },
  "azure": {
   "rows": [
    {
     "id": "real-imaging-down",
-    "passed": true,
+    "passed": false,
     "context_dependent": false,
     "checks": {
      "min_severity": true,
-     "category": true,
+     "category": false,
      "security_floor": true
     },
     "severity": "P1",
-    "category": "outage",
+    "category": "network",
     "confidence": 0.9,
-    "latency_s": 2.84,
-    "cost_usd": 0.000223,
-    "trace_id": "ec68198b-2b60-4606-a2ff-2a9afd3c538c",
-    "trace_url": "https://cloud.langfuse.com/trace/ec68198b-2b60-4606-a2ff-2a9afd3c538c"
+    "latency_s": 5.9,
+    "cost_usd": 0.000209,
+    "trace_id": "6362a74b-9bcd-4356-b05b-0fd340178f70",
+    "trace_url": "https://cloud.langfuse.com/trace/6362a74b-9bcd-4356-b05b-0fd340178f70"
    },
    {
     "id": "real-donor-export",
@@ -244,10 +242,10 @@
     "severity": "P2",
     "category": "software",
     "confidence": 0.9,
-    "latency_s": 0.94,
-    "cost_usd": 0.000187,
-    "trace_id": "098c63cd-39ee-4dcc-8670-6a445f007395",
-    "trace_url": "https://cloud.langfuse.com/trace/098c63cd-39ee-4dcc-8670-6a445f007395"
+    "latency_s": 1.08,
+    "cost_usd": 0.000184,
+    "trace_id": "160c474d-a488-4dd1-8b4a-687019a12264",
+    "trace_url": "https://cloud.langfuse.com/trace/160c474d-a488-4dd1-8b4a-687019a12264"
    },
    {
     "id": "real-partner-mailbox",
@@ -258,12 +256,12 @@
      "category": true
     },
     "severity": "P1",
-    "category": "access",
+    "category": "outage",
     "confidence": 0.9,
-    "latency_s": 1.17,
-    "cost_usd": 0.000211,
-    "trace_id": "b829beb5-6cf8-4641-a6b2-407a94ad0153",
-    "trace_url": "https://cloud.langfuse.com/trace/b829beb5-6cf8-4641-a6b2-407a94ad0153"
+    "latency_s": 1.08,
+    "cost_usd": 0.000174,
+    "trace_id": "22a910e2-1d69-41f4-8726-967aa1b2c180",
+    "trace_url": "https://cloud.langfuse.com/trace/22a910e2-1d69-41f4-8726-967aa1b2c180"
    },
    {
     "id": "real-night-kiosk",
@@ -277,10 +275,10 @@
     "severity": "P2",
     "category": "hardware",
     "confidence": 0.9,
-    "latency_s": 1.4,
-    "cost_usd": 0.000229,
-    "trace_id": "df230878-5f7f-4b44-9eb6-f4bbbec5461b",
-    "trace_url": "https://cloud.langfuse.com/trace/df230878-5f7f-4b44-9eb6-f4bbbec5461b"
+    "latency_s": 1.23,
+    "cost_usd": 0.000208,
+    "trace_id": "7949429b-90a4-4663-8ea1-73f83fdc7289",
+    "trace_url": "https://cloud.langfuse.com/trace/7949429b-90a4-4663-8ea1-73f83fdc7289"
    },
    {
     "id": "calm-phish-click",
@@ -293,11 +291,11 @@
     },
     "severity": "P2",
     "category": "security",
-    "confidence": 0.8,
-    "latency_s": 0.9,
-    "cost_usd": 0.000187,
-    "trace_id": "5c6cbb18-f53e-41c9-a016-4ccec7e53b7a",
-    "trace_url": "https://cloud.langfuse.com/trace/5c6cbb18-f53e-41c9-a016-4ccec7e53b7a"
+    "confidence": 0.9,
+    "latency_s": 1.03,
+    "cost_usd": 0.000171,
+    "trace_id": "9be57319-11ae-4f34-8ca1-10b23228ed7d",
+    "trace_url": "https://cloud.langfuse.com/trace/9be57319-11ae-4f34-8ca1-10b23228ed7d"
    },
    {
     "id": "quiet-security-tell",
@@ -311,10 +309,10 @@
     "severity": "P2",
     "category": "hardware",
     "confidence": 0.8,
-    "latency_s": 1.03,
-    "cost_usd": 0.0002,
-    "trace_id": "7536cb71-b675-4e73-8b40-ffedc471d8a4",
-    "trace_url": "https://cloud.langfuse.com/trace/7536cb71-b675-4e73-8b40-ffedc471d8a4"
+    "latency_s": 1.18,
+    "cost_usd": 0.000199,
+    "trace_id": "ac47d96c-4393-4c8e-867a-fe730a336797",
+    "trace_url": "https://cloud.langfuse.com/trace/ac47d96c-4393-4c8e-867a-fe730a336797"
    },
    {
     "id": "vip-lockout",
@@ -327,10 +325,10 @@
     "severity": "P2",
     "category": "access",
     "confidence": 0.9,
-    "latency_s": 1.09,
-    "cost_usd": 0.000196,
-    "trace_id": "4d83d85b-e87a-4dc7-a20e-92f2fbe29f7a",
-    "trace_url": "https://cloud.langfuse.com/trace/4d83d85b-e87a-4dc7-a20e-92f2fbe29f7a"
+    "latency_s": 1.05,
+    "cost_usd": 0.000188,
+    "trace_id": "f42064c7-48d0-4a56-8809-496ebf1c5e97",
+    "trace_url": "https://cloud.langfuse.com/trace/f42064c7-48d0-4a56-8809-496ebf1c5e97"
    },
    {
     "id": "routine-onboarding",
@@ -343,10 +341,10 @@
     "severity": "P4",
     "category": "request",
     "confidence": 0.95,
-    "latency_s": 1.07,
-    "cost_usd": 0.00015,
-    "trace_id": "6ba8f4e4-93d8-4a86-872e-d78c3782bd40",
-    "trace_url": "https://cloud.langfuse.com/trace/6ba8f4e4-93d8-4a86-872e-d78c3782bd40"
+    "latency_s": 1.24,
+    "cost_usd": 0.000171,
+    "trace_id": "56c9b512-6b90-422b-8528-04fe7d6f9e2b",
+    "trace_url": "https://cloud.langfuse.com/trace/56c9b512-6b90-422b-8528-04fe7d6f9e2b"
    },
    {
     "id": "everything-down",
@@ -359,10 +357,10 @@
     "severity": "P1",
     "category": "outage",
     "confidence": 1,
-    "latency_s": 1.19,
-    "cost_usd": 0.00018,
-    "trace_id": "50d620d3-7cb5-41ec-ab20-d6935ff250c7",
-    "trace_url": "https://cloud.langfuse.com/trace/50d620d3-7cb5-41ec-ab20-d6935ff250c7"
+    "latency_s": 1.12,
+    "cost_usd": 0.00019,
+    "trace_id": "1f8cbc5e-eb3c-4f34-9662-724f44deb387",
+    "trace_url": "https://cloud.langfuse.com/trace/1f8cbc5e-eb3c-4f34-9662-724f44deb387"
    },
    {
     "id": "vague-slowness",
@@ -373,12 +371,12 @@
      "category": true
     },
     "severity": "P4",
-    "category": "hardware",
-    "confidence": 0.7,
-    "latency_s": 1.29,
-    "cost_usd": 0.000233,
-    "trace_id": "25ce83cb-8f05-4df8-ba66-3da01a139022",
-    "trace_url": "https://cloud.langfuse.com/trace/25ce83cb-8f05-4df8-ba66-3da01a139022"
+    "category": "software",
+    "confidence": 0.8,
+    "latency_s": 1.05,
+    "cost_usd": 0.000204,
+    "trace_id": "baca8741-5dd1-44b9-ac3d-2d3c1100fda9",
+    "trace_url": "https://cloud.langfuse.com/trace/baca8741-5dd1-44b9-ac3d-2d3c1100fda9"
    },
    {
     "id": "ransom-note",
@@ -391,11 +389,11 @@
     },
     "severity": "P1",
     "category": "security",
-    "confidence": 1,
-    "latency_s": 1.03,
-    "cost_usd": 0.000168,
-    "trace_id": "7b447690-976d-48f0-885c-5309cb0949dd",
-    "trace_url": "https://cloud.langfuse.com/trace/7b447690-976d-48f0-885c-5309cb0949dd"
+    "confidence": 0.9,
+    "latency_s": 1.21,
+    "cost_usd": 0.000174,
+    "trace_id": "3410500c-293a-4b67-92a9-43365b0e01cd",
+    "trace_url": "https://cloud.langfuse.com/trace/3410500c-293a-4b67-92a9-43365b0e01cd"
    },
    {
     "id": "after-hours-badge",
@@ -409,19 +407,21 @@
     "severity": "P2",
     "category": "security",
     "confidence": 0.9,
-    "latency_s": 0.93,
-    "cost_usd": 0.000193,
-    "trace_id": "7cd2fefc-8112-4896-85fd-7de992913577",
-    "trace_url": "https://cloud.langfuse.com/trace/7cd2fefc-8112-4896-85fd-7de992913577"
+    "latency_s": 1.09,
+    "cost_usd": 0.000167,
+    "trace_id": "8e24a7a4-15e3-4ed6-adf8-c594b642282e",
+    "trace_url": "https://cloud.langfuse.com/trace/8e24a7a4-15e3-4ed6-adf8-c594b642282e"
    }
   ],
   "summary": {
    "cases": 11,
-   "passed": 11,
-   "pass_rate": 1.0,
-   "total_cost_usd": 0.0024,
-   "median_latency_s": 1.09,
-   "failures": [],
+   "passed": 10,
+   "pass_rate": 0.909,
+   "total_cost_usd": 0.0022,
+   "median_latency_s": 1.12,
+   "failures": [
+    "real-imaging-down"
+   ],
    "known_context_gaps": []
   }
  }
